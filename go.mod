@@ -3,7 +3,7 @@ module github.com/plexusone/omni-onepassword
 go 1.26.0
 
 require (
-	github.com/1password/onepassword-sdk-go v0.4.1
+	github.com/1password/onepassword-sdk-go v0.5.0
 	github.com/plexusone/omnivault v0.6.1
 )
 
